@@ -32,5 +32,5 @@ Patfi is intended for all audiences, including children. No sensitive content or
 
 For any questions regarding privacy or this policy, you can contact:
 
-Matthieu VDG  
+Mathieu Vandeginste
 ✉️ [matvdg@me.com](mailto:matvdg@me.com)
