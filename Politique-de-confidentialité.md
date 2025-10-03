@@ -32,5 +32,5 @@ Patfi est destiné à tout public, y compris les enfants. Aucun contenu sensible
 
 Pour toute question relative à la confidentialité ou à cette politique, vous pouvez contacter :
 
-Matthieu VDG
+Mathieu Vandeginste
 ✉️ [matvdg@me.com](mailto:matvdg@me.com)
