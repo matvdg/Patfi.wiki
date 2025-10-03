@@ -1,6 +1,6 @@
 # Politique de confidentialité — Patfi
 
-Dernière mise à jour : [26 septembre 2025]
+Dernière mise à jour : [3 octobre 2025]
 
 ## 1. Introduction
 
