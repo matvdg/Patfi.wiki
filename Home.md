@@ -8,7 +8,7 @@ Patfi is a simple, ad-free, ultra-light app that lets you manually track and cat
 Are you looking for a simple app to track all your accounts in your different banks? Tired of tracking apps with ads and subscriptions, with automatic synchronization that never works? Patfi is a very simple, ultra-light app, without ads, without subscriptions, where you can manually enter your balances into your various accounts whenever you want. 
 
 ## Download
-[iOS / iPadOS / watchOS / macOS / visionOS 26+](https://apps.apple.com/us/app/patfi/id6753033441)
+[Download for iOS / iPadOS / watchOS / macOS / visionOS 26+ on AppStore](https://apps.apple.com/us/app/patfi/id6753033441)
 
 ##Key features:
 - Displays your total balance at any time
