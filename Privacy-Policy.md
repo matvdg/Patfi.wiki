@@ -1,6 +1,6 @@
 # Privacy Policy — Patfi
 
-Last updated: [September 26, 2025]
+Last updated: [October 3, 2025]
 
 ## 1. Introduction
 
