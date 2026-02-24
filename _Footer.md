@@ -1,1 +1,1 @@
-© 2025 - Patfi by Mathieu Vandeginste
+© 2026 - Patfi by Mathieu Vandeginste
